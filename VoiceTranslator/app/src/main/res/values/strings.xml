@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voice Translator</string>
+    <string name="from">From (spoken)</string>
+    <string name="to">To (translation)</string>
+    <string name="swap">Swap languages</string>
+    <string name="speak_aloud">Read translation aloud</string>
+    <string name="keep_listening">Keep listening</string>
+    <string name="start">🎤  Start listening</string>
+    <string name="stop">■  Stop</string>
+    <string name="clear">Clear</string>
+    <string name="hint">Pick the language being spoken and the language you want, then tap Start listening. Tap any translation to hear it again; long-press to copy.</string>
+</resources>
